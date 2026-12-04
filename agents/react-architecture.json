@@ -13,12 +13,14 @@
   "permissions": {
     "rules": [
       {
-        "capability": "mcp",
-        "match": [
-          "builtin/*"
-        ],
+        "capability": "builtin",
         "effect": "allow"
       }
     ]
+  },
+  "kiroUpgrade": {
+    "revision": 2,
+    "fingerprint": "sha256:27ff73b325326230659b23f74350eb678847944d97af07407ca5aad4d4b809be",
+    "source": "sha256:d7994afe0eb8a6d0dc3e3917a42a8a3022c7862210bd6ba075d60dc970a28927"
   }
 }

@@ -70,14 +70,22 @@
   "permissions": {
     "rules": [
       {
+        "capability": "builtin",
+        "effect": "allow"
+      },
+      {
         "capability": "mcp",
         "match": [
-          "builtin/*",
           "git/git_status",
           "io/read_json"
         ],
         "effect": "allow"
       }
     ]
+  },
+  "kiroUpgrade": {
+    "revision": 2,
+    "fingerprint": "sha256:b64c3373021876bcce80f32cace0babc21dac3d94add62ff3ba41b3620cd680c",
+    "source": "sha256:c1438aa6711022e8f89e77d8ce9da46f5268f2966594be4211bd3e9d9853fcb2"
   }
 }

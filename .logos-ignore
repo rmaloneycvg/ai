@@ -1,0 +1,38 @@
+# What the Logos daemon pushes from this folder. Same syntax as .gitignore: the last matching line wins.
+#
+# Push only agents, hooks, mcp, skills and steering, and inside them only .md, .py, .js and .ts files.
+
+# Skip everything...
+*
+
+# ...but look inside every folder...
+!*/
+
+# ...and keep only these file types.
+!*.md
+!*.py
+!*.js
+!*.ts
+
+# At the top level of this folder push nothing, except the folders below (review-agents: the editor's review agents).
+/*
+!/agents/
+!/hooks/
+!/mcp/
+!/skills/
+!/steering/
+!/review-agents/
+
+# Never push build output or installed packages, even when they hold .js/.ts/.py files.
+node_modules/
+dist/
+build/
+out/
+coverage/
+.next/
+.cache/
+.venv/
+venv/
+__pycache__/
+*.d.ts
+*.min.js

@@ -32,12 +32,14 @@
         "effect": "allow"
       },
       {
-        "capability": "mcp",
-        "match": [
-          "builtin/*"
-        ],
+        "capability": "builtin",
         "effect": "allow"
       }
     ]
+  },
+  "kiroUpgrade": {
+    "revision": 2,
+    "fingerprint": "sha256:230bd5e73a699d881ad2f92034977315fba654290f39d27d871dbc8107ff0cdc",
+    "source": "sha256:6e972a36e2ab4a3d80e472662013a348ab7427e4938d1a59da5434a378eca797"
   }
 }
